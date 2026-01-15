@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/5-humanizadores-de",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a 5-humanizadores-de",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/5-humanizadores-de.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://bitcu.co/5-humanizadores-de-ia-gratis-2026/"
+    },
+    "homepage": "https://bitcu.co/5-humanizadores-de-ia-gratis-2026/"
+}
